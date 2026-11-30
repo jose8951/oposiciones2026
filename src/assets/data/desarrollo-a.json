@@ -143,7 +143,7 @@
       ],
       "respuestaCorrecta": 2,
       "anulada": false,
-      "explicacion": "Para agrupar elementos y contarlos en SQL, se debe usar la función 'COUNT' junto con la cláusula 'GROUP BY' especificando las columnas que no forman parte de la agregación."
+      "explicacion": "La opción válida en el test es `CREATE VIEW ExpTramitados AS SELECT IdUsuarioTramitador, COUNT(IdExpediente) FROM Expedientes GROUP BY IdUsuarioTramitador;`, ya que utiliza `COUNT` para contar expedientes y agrupa por `IdUsuarioTramitador` mediante `GROUP BY` (a diferencia de las demás, que omiten el `GROUP BY`, proyectan `IdExpediente` sin agrupar ni agregar o usan `SUM`). Como detalle técnico de SQL Server (T-SQL), al crear una vista con una expresión o función de agregado como `COUNT(IdExpediente)` conviene asignar nombre a esa columna (por ejemplo, `AS TotalExpedientes`), ya que omitirlo impide crear la vista en el motor."
     },
     {
       "id": 10,
