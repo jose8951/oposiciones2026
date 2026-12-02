@@ -1279,7 +1279,7 @@
         "FORTRAN",
         "COBOL"
       ],
-      "respuestaCorrecta": 3,
+      "respuestaCorrecta": 1,
       "anulada": false,
       "explicacion": "PL/SQL (Procedural Language/Structured Query Language) es el lenguaje procedimental de Oracle que amplía el estándar SQL con estructuras de programación de control."
     },
